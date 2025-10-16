@@ -1,0 +1,26 @@
+[
+    {
+        "id":1,
+        "image":"https://img.guess.com/image/upload/f_auto,q_auto:best,dpr_2,b_auto,c_pad,w_600/v1/NA/Style/ECOMM/ZG920776-WIN.jpg",
+        "name":"Bolena Mini Satchel",
+        "price":"3000$"
+    },
+        {
+        "id":1,
+        "image":"https://coach.scene7.com/is/image/Coach/cv934_imblk_a0?$desktopProduct$",
+        "name":"Teri Shoulder Bag",
+        "price":"4000$"
+    },
+        {
+        "id":1,
+        "image":"https://coach.scene7.com/is/image/Coach/cv965_imxdm_a0?$desktopProductZoom$",
+        "name":"Bags",
+        "price":"76000$"
+    },
+        {
+        "id":1,
+        "image":"https://coach.scene7.com/is/image/Coach/cbj05_svmpl_a0?$desktopProduct$",
+        "name":"Asher Shoulder Bag",
+        "price":"6800$"
+    }
+]
